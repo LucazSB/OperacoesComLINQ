@@ -1,0 +1,14 @@
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\bin\Debug\net10.0\OperacoesComLINQ.exe
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\bin\Debug\net10.0\OperacoesComLINQ.deps.json
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\bin\Debug\net10.0\OperacoesComLINQ.runtimeconfig.json
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\bin\Debug\net10.0\OperacoesComLINQ.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\bin\Debug\net10.0\OperacoesComLINQ.pdb
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.AssemblyInfoInputs.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.AssemblyInfo.cs
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.csproj.CoreCompileInputs.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\refint\OperacoesComLINQ.dll
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.pdb
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\OperacoesComLINQ.genruntimeconfig.cache
+C:\Users\LucasSB\Documents\Exemplos_DOT_NET\OperacoesComLINQ\obj\Debug\net10.0\ref\OperacoesComLINQ.dll
